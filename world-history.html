@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>世界史对照 · Global History Context</title>
+  <meta name="description" content="A draft multilingual world-history comparison module for the Jiangshan historical atlas derivative." />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./assets/global-history.css" />
+</head>
+<body>
+  <div class="gh-page">
+    <header class="gh-header">
+      <a class="gh-brand" href="./" id="gh-brand-link">江山时序 · 全球史对照</a>
+      <div class="gh-header-actions">
+        <a class="gh-secondary-link" href="./?lang=en" id="gh-back-link">Back to map</a>
+        <a class="gh-primary-link" id="gh-atlas-link" href="./?lang=en">English atlas</a>
+      </div>
+    </header>
+
+    <section class="gh-hero">
+      <p class="gh-kicker" id="gh-kicker">世界史对照 · 首批种子条目</p>
+      <h1 class="gh-title" id="gh-title">同一时间，不同世界</h1>
+      <p class="gh-lede" id="gh-lede"></p>
+    </section>
+
+    <section class="gh-status-grid" aria-label="Content status">
+      <article class="gh-status-card">
+        <strong id="gh-status-title">发布前状态</strong>
+        <p id="gh-status-1"></p>
+      </article>
+      <article class="gh-status-card">
+        <p id="gh-status-2"></p>
+      </article>
+      <article class="gh-status-card">
+        <p id="gh-status-3"></p>
+      </article>
+    </section>
+
+    <div class="gh-toolbar">
+      <div class="gh-filters" id="gh-filters" role="group" aria-label="Period filter"></div>
+      <input class="gh-search" id="gh-search-input" type="search" autocomplete="off" placeholder="搜索事件、人物、地点或来源" />
+      <span class="gh-count" id="gh-count"></span>
+    </div>
+
+    <main class="gh-cards" id="gh-cards" aria-live="polite"></main>
+
+    <footer class="gh-footer" id="gh-footer"></footer>
+  </div>
+
+  <script src="./js/world-history.js" defer></script>
+</body>
+</html>

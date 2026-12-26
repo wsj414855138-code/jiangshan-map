@@ -1,0 +1,37 @@
+key,module,zh-Hans,en,ja,ko,status,notes
+world_context_entry,navigation,世界史对照,World context,,,draft,New v1 header and more-menu entry
+world_context_page_title,world-history,世界史对照 · 首批种子条目,World-history context · first seed entries,,,draft,Page kicker
+world_context_hero_title,world-history,同一时间，不同世界,Same years, different worlds,,,draft,Original headline
+world_context_hero_lede,world-history,这里不是完整世界史年表，而是面向海外历史爱好者的对照实验：把中国事件与同期地中海、欧洲、亚洲或全球网络中的事件并置。每条都保留来源、版权状态、翻译状态和史学审核状态。,This is not a complete world chronology. It is a pilot for global history readers: Chinese events are placed beside contemporary developments in the Mediterranean, Europe, Asia, or global networks. Every entry keeps source, copyright, translation, and historian-review status.,,,draft,Original explanatory copy
+status_content,world-history,内容状态：草稿,Content: draft,,,draft,Do not publish as reviewed
+status_translation,world-history,翻译状态：机翻待母语审校,Translation: machine-translated, pending native review,,,draft,Human review required
+status_sources,world-history,史料状态：仅引用公开来源，不复制受版权保护的大段译文或图片,Sources: short references and public-domain links only; no large copyrighted translations or images are copied,,,draft,Compliance note
+search_placeholder,world-history,搜索事件、人物、地点或来源,Search events, people, places, or sources,,,draft,Search input
+filter_all,world-history,全部,All,,,draft,Period filter
+filter_qin,world-history,秦,Qin,,,draft,Period filter
+filter_han,world-history,汉,Han,,,draft,Period filter
+filter_tang,world-history,唐,Tang,,,draft,Period filter
+filter_ming,world-history,明,Ming,,,draft,Period filter
+filter_qing,world-history,清,Qing,,,draft,Period filter
+empty_title,world-history,没有匹配条目,No matching entries,,,draft,Empty state
+empty_body,world-history,当前筛选或搜索没有结果。这不是“历史上没有发生”，而是首批种子数据尚未覆盖该时段；可在内容素材包中补充条目。,The current filter or search returned no results. This does not mean nothing happened; the first seed set simply does not cover that period yet. Add entries through the content kit.,,,draft,Prevents misreading empty state
+load_error_title,world-history,数据未能加载,Data could not be loaded,,,draft,Static server guidance
+load_error_body,world-history,请通过本地静态服务器打开本页（例如 python3 -m http.server），不要直接使用 file:// 打开。,Open this page through a local static server, for example python3 -m http.server, rather than directly via file://.,,,draft,Fetch fallback
+china_context,world-history,中国线索,China context,,,draft,Card section
+world_context,world-history,世界同期线索,Contemporary world context,,,draft,Card section
+comparison,world-history,对照说明,Why compare,,,draft,Card section
+sources,world-history,来源与许可,Sources & licenses,,,draft,Card section
+copyright,world-history,版权,Copyright,,,draft,Metadata label
+translation,world-history,翻译,Translation,,,draft,Metadata label
+historian_review,world-history,史学审核,Historian review,,,draft,Metadata label
+back_to_map,world-history,返回中国历史地图,Back to the Chinese history map,,,draft,Navigation
+restricted_prefecture_note,layers,州道政区含 CHGIS 派生边界，公网部署默认关闭；确认许可后，可在本地学术用途下用 ?allowRestrictedLayers=1 临时开启。,CHGIS-derived prefecture boundaries are disabled by default for public deployment. Local academic use can be enabled with ?allowRestrictedLayers=1 after confirming the license.,,,draft,Compliance notice
+footer_derivative,footer,本模块为非官方衍生实验，基于 DeanChensj/jiangshan-map 的 GPL-3.0 代码与数据声明。新增文字为原创草稿；不代表上游项目官方内容。,This is an unofficial derivative experiment based on DeanChensj/jiangshan-map under GPL-3.0 and its data notices. New prose is original draft and is not official upstream content.,,,draft,Attribution and non-official statement
+public_restricted_note,layers,公开构建已移除 CHGIS/Hartwell 派生州道政区几何；URL 开关无法恢复，因为数据未包含在静态产物中。,This public build excludes CHGIS/Hartwell-derived prefecture geometry. A URL override cannot restore it because the data is not included.,,,draft,Shown only in sanitized dist-public
+public_prefecture_disabled_title,layers,公开构建未包含该图层：CHGIS/Hartwell 派生几何已移除。,Not included in this public build: CHGIS/Hartwell-derived geometry was removed.,,,draft,Disabled checkbox tooltip in sanitized build
+english_atlas_button,navigation,英文版地图,English atlas,,,draft,World-history page header action
+alt_1909_label,layers,1909 府界样例（CC0）,1909 prefecture sample (CC0),,,draft,Single late-Qing cross-section; not a multi-dynasty replacement
+alt_1909_source,layers,来源：Virtual Shanghai / ENP-China，CC0 1.0；仅 1909 年断面。,Source: Virtual Shanghai / ENP-China, CC0 1.0; 1909 cross-section only.,,,draft,Attribution and coverage limitation
+alt_1909_unavailable,layers,该 CC0 样例仅覆盖 1909 年；时间轴到达 1909 年时才可开启。,This CC0 sample covers 1909 only; enable it when the timeline reaches 1909.,,,draft,Timeline-linked availability
+alt_1909_available,layers,仅在 1909 年可用；V1 文件不含府名属性，不得外推到其他朝代。,Available at 1909 only; the V1 file has no unit-name attributes and must not be extrapolated to other dynasties.,,,draft,Prototype limitation
+alt_1909_active,layers,正在显示 1909 年清代府级数字化多边形；来源为 Virtual Shanghai / ENP-China，CC0 1.0。,Showing digitized 1909 Qing administrative-unit polygons from Virtual Shanghai / ENP-China under CC0 1.0.,,,draft,Active layer status

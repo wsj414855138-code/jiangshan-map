@@ -1,0 +1,23 @@
+{
+  "dataset": "Virtual Shanghai Prefectures in 1909 Qing China (boundaries)",
+  "year": 1909,
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "commercialUse": true,
+  "redistribution": true,
+  "derivatives": true,
+  "attributionRequired": false,
+  "courtesyAttribution": "Virtual Shanghai / ENP-China",
+  "sourcePage": "https://www.virtualshanghai.net/Data/Tables?ID=199",
+  "downloadUrl": "https://www.virtualshanghai.net/Asset/Source/dbData_ID-199_No-01.zip",
+  "sourceZipSha256": "99a7d3050c17a82f81d1e9de50ea461af0f61bba5441313622ac0c02442f0257",
+  "runtimeJs": "js/historical-alt-1909-data.js",
+  "geojson": "data/historical-alternatives/geojson/prefectures-1909-v1.geojson",
+  "coverageLimitations": [
+    "Only the 1909 Xuantong 1 cross-section.",
+    "No Qin/Han/Tang/Song/Yuan/Ming or other Qing years.",
+    "V1 download lacks prefecture name attributes.",
+    "Geometry is a digitization of the 1909 Commercial Press atlas; precision and datum should be independently checked for academic use.",
+    "Chinese public-map review and representation rules still apply to public deployment."
+  ]
+}

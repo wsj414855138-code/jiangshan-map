@@ -1,0 +1,145 @@
+{
+  "generatedAt": "2026-12-26T03:41:48.484Z",
+  "sourceRoot": "/home/user/Doubao/chats/38457123344129794/jiangshan-map",
+  "outputRoot": "/home/user/Doubao/chats/38457123344129794/jiangshan-map/dist-public",
+  "restrictedKeysRemoved": [
+    "prefectures",
+    "prefectureFeatures",
+    "prefecture_geometry"
+  ],
+  "files": [
+    {
+      "file": "js/atlas_boot.js",
+      "output": "js/atlas_boot.js",
+      "removedCollections": 1,
+      "removedFeatures": 0,
+      "snapshotKeys": 2
+    },
+    {
+      "file": "js/atlas_snapshots.js",
+      "output": "js/atlas_snapshots.js",
+      "removedCollections": 115,
+      "removedFeatures": 0,
+      "snapshotKeys": 230
+    },
+    {
+      "file": "js/snapshots/beisong.js",
+      "output": "js/snapshots/beisong.js",
+      "removedCollections": 12,
+      "removedFeatures": 0,
+      "snapshotKeys": 12
+    },
+    {
+      "file": "js/snapshots/donghan.js",
+      "output": "js/snapshots/donghan.js",
+      "removedCollections": 3,
+      "removedFeatures": 0,
+      "snapshotKeys": 18
+    },
+    {
+      "file": "js/snapshots/dongjin.js",
+      "output": "js/snapshots/dongjin.js",
+      "removedCollections": 23,
+      "removedFeatures": 0,
+      "snapshotKeys": 23
+    },
+    {
+      "file": "js/snapshots/ming.js",
+      "output": "js/snapshots/ming.js",
+      "removedCollections": 4,
+      "removedFeatures": 0,
+      "snapshotKeys": 14
+    },
+    {
+      "file": "js/snapshots/nanbei.js",
+      "output": "js/snapshots/nanbei.js",
+      "removedCollections": 15,
+      "removedFeatures": 0,
+      "snapshotKeys": 15
+    },
+    {
+      "file": "js/snapshots/nansong.js",
+      "output": "js/snapshots/nansong.js",
+      "removedCollections": 11,
+      "removedFeatures": 0,
+      "snapshotKeys": 13
+    },
+    {
+      "file": "js/snapshots/qin.js",
+      "output": "js/snapshots/qin.js",
+      "removedCollections": 6,
+      "removedFeatures": 0,
+      "snapshotKeys": 6
+    },
+    {
+      "file": "js/snapshots/qing.js",
+      "output": "js/snapshots/qing.js",
+      "removedCollections": 7,
+      "removedFeatures": 0,
+      "snapshotKeys": 21
+    },
+    {
+      "file": "js/snapshots/roc.js",
+      "output": "js/snapshots/roc.js",
+      "removedCollections": 1,
+      "removedFeatures": 0,
+      "snapshotKeys": 12
+    },
+    {
+      "file": "js/snapshots/sanguo.js",
+      "output": "js/snapshots/sanguo.js",
+      "removedCollections": 2,
+      "removedFeatures": 0,
+      "snapshotKeys": 6
+    },
+    {
+      "file": "js/snapshots/sui.js",
+      "output": "js/snapshots/sui.js",
+      "removedCollections": 1,
+      "removedFeatures": 0,
+      "snapshotKeys": 5
+    },
+    {
+      "file": "js/snapshots/tang.js",
+      "output": "js/snapshots/tang.js",
+      "removedCollections": 3,
+      "removedFeatures": 0,
+      "snapshotKeys": 31
+    },
+    {
+      "file": "js/snapshots/wudai.js",
+      "output": "js/snapshots/wudai.js",
+      "removedCollections": 2,
+      "removedFeatures": 0,
+      "snapshotKeys": 13
+    },
+    {
+      "file": "js/snapshots/xihan.js",
+      "output": "js/snapshots/xihan.js",
+      "removedCollections": 5,
+      "removedFeatures": 0,
+      "snapshotKeys": 12
+    },
+    {
+      "file": "js/snapshots/xijin.js",
+      "output": "js/snapshots/xijin.js",
+      "removedCollections": 1,
+      "removedFeatures": 0,
+      "snapshotKeys": 4
+    },
+    {
+      "file": "js/snapshots/yuan.js",
+      "output": "js/snapshots/yuan.js",
+      "removedCollections": 2,
+      "removedFeatures": 0,
+      "snapshotKeys": 7
+    },
+    {
+      "file": "js/snapshots/zhanguo.js",
+      "output": "js/snapshots/zhanguo.js",
+      "removedCollections": 17,
+      "removedFeatures": 0,
+      "snapshotKeys": 17
+    }
+  ]
+}

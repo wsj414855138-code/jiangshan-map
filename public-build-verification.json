@@ -1,0 +1,452 @@
+{
+  "dist": "/home/user/Doubao/chats/38457123344129794/jiangshan-map/dist-public",
+  "generatedAt": "2026-12-26T03:42:51.619Z",
+  "fileCount": 402,
+  "snapshotBundleCount": 19,
+  "jsonFileCount": 9,
+  "checkCount": 84,
+  "failureCount": 0,
+  "failures": [],
+  "checks": [
+    {
+      "name": "no-source-atlas-directory",
+      "ok": true,
+      "path": "data/atlas"
+    },
+    {
+      "name": "no-standalone-geojson",
+      "ok": true,
+      "count": 0,
+      "licensed": 1
+    },
+    {
+      "name": "json-no-prefectures:PUBLIC_BUILD_INFO.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:assets/terrain/index.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:data/historical-alternatives/1909-license.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:data/public-build-manifest.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:data/world-history/seed.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:public-build-verification.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:vercel.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:workers/feedback/package.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "json-no-prefectures:workers/stats/package.json",
+      "ok": true,
+      "hits": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/atlas_boot.js",
+      "ok": true,
+      "snapshotCount": 2,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/atlas_snapshots.js",
+      "ok": true,
+      "snapshotCount": 230,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/beisong.js",
+      "ok": true,
+      "snapshotCount": 12,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/donghan.js",
+      "ok": true,
+      "snapshotCount": 18,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/dongjin.js",
+      "ok": true,
+      "snapshotCount": 23,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/ming.js",
+      "ok": true,
+      "snapshotCount": 14,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/nanbei.js",
+      "ok": true,
+      "snapshotCount": 15,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/nansong.js",
+      "ok": true,
+      "snapshotCount": 13,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/qin.js",
+      "ok": true,
+      "snapshotCount": 6,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/qing.js",
+      "ok": true,
+      "snapshotCount": 21,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/roc.js",
+      "ok": true,
+      "snapshotCount": 12,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/sanguo.js",
+      "ok": true,
+      "snapshotCount": 6,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/sui.js",
+      "ok": true,
+      "snapshotCount": 5,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/tang.js",
+      "ok": true,
+      "snapshotCount": 31,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/wudai.js",
+      "ok": true,
+      "snapshotCount": 13,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/xihan.js",
+      "ok": true,
+      "snapshotCount": 12,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/xijin.js",
+      "ok": true,
+      "snapshotCount": 4,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/yuan.js",
+      "ok": true,
+      "snapshotCount": 7,
+      "badSnapshots": []
+    },
+    {
+      "name": "bundle-no-prefectures:js/snapshots/zhanguo.js",
+      "ok": true,
+      "snapshotCount": 17,
+      "badSnapshots": []
+    },
+    {
+      "name": "no-restricted-fetch:index.html",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/app.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_annotate.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_api.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_boot.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_feedback.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_genealogy.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_narrator.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_person.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_quiz.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_quiz_era.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_search.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_snapshots.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/atlas_track.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/china_geo_data.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/deployment-config.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/event_pinyin.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/global-ui-copy.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/historical-alt-1909-data.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/historical-alt-layer.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/i18n_dict.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/lore_core.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/lore_detail.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/map_data.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/milestone_sources.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/public-build-marker.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/quiz_poster.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/beisong.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/donghan.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/dongjin.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/ming.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/nanbei.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/nansong.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/qin.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/qing.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/roc.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/sanguo.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/sui.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/tang.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/wudai.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/xihan.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/xijin.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/yuan.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/snapshots/zhanguo.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/world-history.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:js/zh_hant.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:topics/assets/topics.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/feedback/admin.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/feedback/src/admin_html.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/feedback/src/index.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/feedback/test.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/stats/src/index.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:workers/stats/test.js",
+      "ok": true,
+      "matched": false
+    },
+    {
+      "name": "no-restricted-fetch:world-history.html",
+      "ok": true,
+      "matched": false
+    }
+  ]
+}
