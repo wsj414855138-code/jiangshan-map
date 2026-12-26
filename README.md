@@ -259,6 +259,15 @@ Serve the repo (`python3 -m http.server 8000`) and open `http://localhost:8000/g
 
 ---
 
+## Global History v1 derivative notice
+
+This repository branch (`feat/global-history-v1`) is an **unofficial derivative experiment** based on [`DeanChensj/jiangshan-map`](https://github.com/DeanChensj/jiangshan-map). It is not affiliated with, endorsed by, or officially maintained by the upstream project.
+
+- The upstream GPL-3.0 code, copyright notices, source attribution, and upstream links remain in place and must not be removed.
+- Files added for this Global History v1 pilot (the visual layer in `assets/global-history.css`, the world-history module, deployment scripts, and new UI copy) are original implementation and content drafts unless otherwise stated; code continues under GPL-3.0, while historical data and third-party content retain their own licenses and restrictions.
+- The world-history entries are draft material: machine translation has not been reviewed by a native speaker or historian.
+- CHGIS V6 / Hartwell-derived prefecture boundaries are **not** GPL-3.0 and must not be redistributed or used commercially without authorization. The public build strips this geometry; see [`GLOBAL_V1_NOTICE.md`](./GLOBAL_V1_NOTICE.md), [`DERIVATION_CHANGELOG.md`](./DERIVATION_CHANGELOG.md), and [`DEPLOYMENT_COMPLIANCE.md`](./DEPLOYMENT_COMPLIANCE.md) for the change log, attribution, and distribution gate.
+
 ## Data Sources & License
 
 Code and project-authored data are licensed under **GPL-3.0**, with one exception: prefecture-level boundaries derived from CHGIS remain under CHGIS's own terms.

@@ -14047,7 +14047,11 @@
         this.closeMilestoneBalloon();
         const runHover = () => {
           this.closeMilestoneBalloon();
-          if (this._deferredPrefectureSnap) {
+          const restrictedLayersAllowed = Boolean(
+            window.JIANGSHAN_DEPLOY_CONFIG &&
+              window.JIANGSHAN_DEPLOY_CONFIG.allowRestrictedLayers
+          );
+          if (this._deferredPrefectureSnap && restrictedLayersAllowed) {
             const prefChk = this._id('chk-prefectures');
             if (prefChk) prefChk.checked = true;
             if (this.grpPrefectures && this.grpPrefectures.classList) {

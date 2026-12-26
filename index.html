@@ -402,6 +402,11 @@
   </script>
   <title>江山时序 · 中国历史地图时间轴（战国至现代历代疆域、州郡政区与古今地名沿革）</title>
   <link rel="stylesheet" href="css/style.css?v=5eafdd23" />
+  <link rel="stylesheet" href="assets/global-history.css?v=global-v1" />
+  <script defer src="js/deployment-config.js?v=global-v1"></script>
+  <script defer src="js/global-ui-copy.js?v=global-v1"></script>
+  <script defer src="js/historical-alt-1909-data.js?v=global-v1"></script>
+  <script defer src="js/historical-alt-layer.js?v=global-v1"></script>
   <script defer src="js/china_geo_data.js?v=aa50363b"></script>
   <script defer src="js/atlas_boot.js?v=cc9334f7"></script>
   <script defer src="js/map_data.js?v=c072deb5"></script>
@@ -821,6 +826,7 @@
         <h1 id="site-heading">
           <a class="home-link" id="act-home" href="./" title="回到首页"><span class="seal-mark" id="txt-seal">江山时序</span></a>
           <span class="subtitle-mark" id="txt-subtitle">中国历史地图 · 战国 → 今</span>
+          <a class="gh-world-entry" href="world-history.html" data-gh-zh="世界史对照" data-gh-en="World context" title="世界史对照种子页 / World-history context pilot">世界史对照</a>
         </h1>
       </div>
       <div class="control-strip" role="toolbar" aria-label="地图图层与交互模式">
@@ -883,11 +889,18 @@
           <div class="layers-pop-heading" id="txt-layer-grp-hist">历史舆图要素</div>
           <div class="layers-pop-grid">
             <label class="layer-chip"><input type="checkbox" id="chk-polities" checked /><span id="lbl-polities">历史疆域</span></label>
-            <label class="layer-chip"><input type="checkbox" id="chk-prefectures" checked /><span id="lbl-prefectures">州道政区</span></label>
+            <label class="layer-chip" title="CHGIS-derived boundaries: public deployment disabled by default; local academic override only after license review"><input type="checkbox" id="chk-prefectures" data-restricted-source="CHGIS V6 / Hartwell China Historical GIS" /><span id="lbl-prefectures">州道政区</span></label>
+            <label class="layer-chip alt-1909-chip" title="CC0 single 1909 Qing cross-section; not a multi-dynasty prefecture dataset"><input type="checkbox" id="chk-alt-1909" disabled /><span id="lbl-alt-1909" data-gh-zh="1909 府界样例（CC0）" data-gh-en="1909 prefecture sample (CC0)">1909 府界样例（CC0）</span></label>
             <label class="layer-chip"><input type="checkbox" id="chk-settlements" checked /><span id="lbl-settlements">古地名</span></label>
             <label class="layer-chip" title="名关雄隘 · 长城 · 大运河 · 丝绸之路"><input type="checkbox" id="chk-corridors" checked /><span id="lbl-corridors">关河丝路</span></label>
             <label class="layer-chip" title="关闭后，时间轴步进与播放仅停靠疆域变化节点"><input type="checkbox" id="chk-milestones" checked /><span id="lbl-milestones">重大事件</span></label>
           </div>
+          <p class="gh-restricted-note" id="gh-restricted-note" data-gh-zh="州道政区含 CHGIS 派生边界，公网部署默认关闭；确认许可后，可在本地学术用途下用 ?allowRestrictedLayers=1 临时开启。" data-gh-en="CHGIS-derived prefecture boundaries are disabled by default for public deployment. Local academic use can be enabled with ?allowRestrictedLayers=1 after confirming the license."></p>
+          <p class="gh-restricted-note alt-1909-status" id="alt-1909-status"></p>
+          <p class="alt-1909-source-line">
+            <a href="https://www.virtualshanghai.net/Data/Tables?ID=199" target="_blank" rel="noopener noreferrer">Virtual Shanghai · Prefectures in 1909 Qing China</a>
+            <span>CC0 1.0 · 仅 1909 单断面，不代表其他朝代</span>
+          </p>
         </div>
         <div class="layers-pop-section">
           <div class="layers-pop-heading" id="txt-layer-grp-mod">山川与现代参照</div>
@@ -950,6 +963,13 @@
           </span>
         </button>
         <div class="more-pop-divider more-mobile-only" role="separator"></div>
+        <a id="lnk-world-context" class="more-pop-link" role="menuitem" href="world-history.html">
+          <svg class="btn-svg" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.35"/><path d="M2.2 8h11.6M8 1.8c1.7 1.7 2.6 3.8 2.6 6.2S9.7 12.5 8 14.2C6.3 12.5 5.4 10.4 5.4 8S6.3 3.5 8 1.8z" fill="none" stroke="currentColor" stroke-width="1.15"/></svg>
+          <span class="more-link-text">
+            <span class="more-link-title" data-gh-zh="世界史对照" data-gh-en="World context">世界史对照</span>
+            <span class="more-link-sub" data-gh-zh="首批草稿条目 · 来源与翻译状态" data-gh-en="Draft entries with source and review status">首批草稿条目 · 来源与翻译状态</span>
+          </span>
+        </a>
         <a id="lnk-more-guide" class="more-pop-link" role="menuitem" href="topics/about.html" target="_blank" rel="noopener">
           <svg class="btn-svg" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.35"/><line x1="8" y1="7.2" x2="8" y2="11.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="4.9" r="0.9" fill="currentColor"/></svg>
           <span class="more-link-text">
@@ -1027,12 +1047,13 @@
               <g id="grp-neighbors"></g>
               <g id="grp-provinces"></g>
               <g id="grp-polities"></g>
-              <g id="grp-prefectures"></g>
+              <g id="grp-prefectures" class="is-hidden"></g>
+              <g id="grp-alt-1909" class="is-hidden"></g>
               <g id="grp-rivers"></g>
               <g id="grp-ghost-diff"></g>
               <g id="grp-corridors"></g>
               <g id="grp-prov-names" class="is-hidden"></g>
-              <g id="grp-region-labels"></g>
+              <g id="grp-region-labels" class="is-hidden"></g>
               <g id="grp-polity-labels"></g>
               <g id="grp-settlements"></g>
               <g id="grp-milestones"></g>
@@ -1232,6 +1253,11 @@
         </div>
       </aside>
     </main>
+
+    <aside class="gh-derivative-credit" id="gh-derivative-credit" aria-label="Derivative attribution">
+      <span class="gh-derivative-credit-text" data-gh-zh="本页面为基于开源项目 DeanChensj/jiangshan-map（江山时序，GPL-3.0）的非官方衍生改造；上游版权、许可证与来源链接保持不变。本分支新增的视觉层、世界史对照模块与文案为原创草稿，不代表上游官方内容。" data-gh-en="Unofficial derivative built on the open-source DeanChensj/jiangshan-map (Chronicles of the Realm, GPL-3.0). Upstream copyright, license, and source links remain intact. The visual layer, world-history module, and new copy added in this branch are original drafts and are not official upstream content."></span>
+      <a class="gh-derivative-credit-link" href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noopener noreferrer">Upstream: DeanChensj/jiangshan-map</a>
+    </aside>
 
     <footer id="scrubber-dock" aria-label="历史年份时间轴">
       <div class="playback-controls-group">

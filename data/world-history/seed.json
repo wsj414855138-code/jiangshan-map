@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "global-history-v1.0",
+  "generatedAt": "2026-12-13",
+  "status": "draft_seed",
+  "translationPolicy": "English text is machine-translated from the Chinese draft and has not passed a human historian or native-speaker review. Do not treat it as final published copy.",
+  "copyrightPolicy": "Ancient primary texts are referenced only as short quotations or source links where their public-domain status is clear. Modern summaries are original draft text; project ownership and publication license must be confirmed before commercial use. Third-party factual references are not copied.",
+  "entries": [
+    {
+      "id": "wh-qin-221",
+      "period": "qin",
+      "year": -221,
+      "yearLabel": "221 BCE",
+      "china": {
+        "titleZh": "秦统一六国",
+        "titleEn": "Qin unifies the six rival states",
+        "summaryZh": "秦王嬴政完成对六国的兼并，建立秦朝，并推行郡县制、统一文字、货币和度量衡等制度。",
+        "summaryEn": "Ying Zheng completed the conquest of the six rival states and established the Qin dynasty, while promoting commanderies and counties, a common script, currency, and weights and measures."
+      },
+      "world": {
+        "titleZh": "地中海世界：第二次布匿战争前夕",
+        "titleEn": "The Mediterranean on the eve of the Second Punic War",
+        "summaryZh": "罗马与迦太基在西地中海的竞争持续；公元前221年前后，汉尼拔在西班牙取得指挥权，随后引发第二次布匿战争。",
+        "summaryEn": "Rome and Carthage continued their rivalry in the western Mediterranean. Around 221 BCE, Hannibal took command in Iberia, setting the stage for the Second Punic War."
+      },
+      "comparison": {
+        "zh": "同一时期，东亚出现大规模中央集权帝国的制度实验；地中海则处于罗马与迦太基的长期争霸阶段。两者的政治结构、交通网络和货币制度不能简单等同。",
+        "en": "At the same time, East Asia saw a large-scale experiment in centralized imperial administration, while the Mediterranean was shaped by the long rivalry between Rome and Carthage. Their political structures, transport networks, and monetary systems should not be treated as equivalent."
+      },
+      "sources": [
+        {
+          "title": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7006",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "Second Punic War — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_Punic_War",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft; no third-party prose copied",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-han-138",
+      "period": "han",
+      "year": -138,
+      "yearLabel": "138 BCE",
+      "china": {
+        "titleZh": "张骞首次出使西域",
+        "titleEn": "Zhang Qian begins his first mission to the Western Regions",
+        "summaryZh": "汉武帝派遣张骞出使大月氏，试图联合其夹击匈奴。张骞此行虽未完成军事结盟目标，却带回了关于西域地理、物产和政治格局的重要信息。",
+        "summaryEn": "Emperor Wu of Han sent Zhang Qian to the Yuezhi in an attempt to form an alliance against the Xiongnu. Although the military alliance was not achieved, the mission yielded important information about the geography, products, and political landscape of the Western Regions."
+      },
+      "world": {
+        "titleZh": "罗马在东地中海的扩张",
+        "titleEn": "Roman expansion in the eastern Mediterranean",
+        "summaryZh": "公元前2世纪，罗马在马其顿、希腊和小亚细亚等地的影响持续扩大；公元前146年科林斯被毁，罗马对希腊地区的控制进一步加强。",
+        "summaryEn": "During the second century BCE, Roman influence expanded in Macedonia, Greece, and Anatolia. The destruction of Corinth in 146 BCE strengthened Roman control over the Greek world."
+      },
+      "comparison": {
+        "zh": "张骞出使与罗马东扩都发生在欧亚大陆的不同区域，但二者的目的、路线、同盟关系和史料类型不同，不宜直接比较“开放程度”或“帝国强弱”。",
+        "en": "Zhang Qian's mission and Roman expansion occurred in different parts of Eurasia. Their aims, routes, alliances, and surviving sources differ, so they should not be reduced to a simple comparison of openness or imperial strength."
+      },
+      "sources": [
+        {
+          "title": "《史记·大宛列传》",
+          "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7123",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "Roman Republic — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roman_Republic",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-han-105",
+      "period": "han",
+      "year": 105,
+      "yearLabel": "105 CE",
+      "china": {
+        "titleZh": "蔡伦改进造纸工艺",
+        "titleEn": "Cai Lun improves papermaking",
+        "summaryZh": "据《后汉书》记载，蔡伦在元兴元年奏上改进后的造纸方法，使用树皮、麻头、破布和旧渔网等原料。该记载反映的是工艺改进与推广，而非纸张的绝对起源。",
+        "summaryEn": "According to the Book of the Later Han, Cai Lun presented an improved papermaking method in 105 CE using bark, hemp waste, rags, and old fishing nets. The account documents an improvement and promotion of the craft, not the absolute invention of paper."
+      },
+      "world": {
+        "titleZh": "图拉真统治时期的罗马帝国",
+        "titleEn": "The Roman Empire under Trajan",
+        "summaryZh": "图拉真于98年至117年在位，其统治时期包括对达契亚的战争和帝国疆域的进一步扩张。",
+        "summaryEn": "Trajan ruled from 98 to 117 CE. His reign included campaigns in Dacia and further expansion of Roman territory."
+      },
+      "comparison": {
+        "zh": "造纸术的改进与罗马帝国的军事扩张属于不同历史线索。比较时应区分技术传播、政治事件和史料可信度，避免把不同文明的技术成就按单一时间线作因果连接。",
+        "en": "The improvement of papermaking and Roman military expansion are separate historical threads. Comparison should distinguish technological diffusion, political events, and source reliability rather than imposing a single causal timeline."
+      },
+      "sources": [
+        {
+          "title": "《后汉书·宦者列传·蔡伦》",
+          "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B778",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "Trajan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trajan",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-tang-618",
+      "period": "tang",
+      "year": 618,
+      "yearLabel": "618 CE",
+      "china": {
+        "titleZh": "唐朝建立",
+        "titleEn": "The Tang dynasty is founded",
+        "summaryZh": "李渊在长安称帝，建立唐朝。此后唐朝逐步统一全国，并在制度、科举、都城规划和对外交流方面形成长期影响。",
+        "summaryEn": "Li Yuan proclaimed himself emperor in Chang'an and founded the Tang dynasty. The dynasty gradually unified the country and later became influential through its institutions, civil-service examinations, urban planning, and external exchanges."
+      },
+      "world": {
+        "titleZh": "拜占庭与萨珊波斯的长期战争",
+        "titleEn": "The long Byzantine–Sasanian war",
+        "summaryZh": "602年至628年的拜占庭—萨珊战争使双方消耗巨大；618年前后，萨珊军队仍在中东和小亚细亚方向推进，战争直到628年才结束。",
+        "summaryEn": "The Byzantine–Sasanian War of 602–628 exhausted both empires. Around 618, Sasanian forces were still advancing in the Middle East and Anatolia; the war ended only in 628."
+      },
+      "comparison": {
+        "zh": "唐朝建立与拜占庭、萨珊战争处于同一时段，但它们是不同政治体系中的事件。世界史对照的价值在于呈现时间重叠和互动网络，而不是证明某一文明“领先”或“落后”。",
+        "en": "The founding of Tang and the Byzantine–Sasanian war overlapped in time but belonged to different political systems. The value of global comparison is to reveal temporal overlap and networks of interaction, not to rank civilizations as ahead or behind."
+      },
+      "sources": [
+        {
+          "title": "《旧唐书·高祖本纪》",
+          "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E6%9B%B8/%E5%8D%B7001",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "Byzantine–Sasanian War of 602–628 — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-ming-1405",
+      "period": "ming",
+      "year": 1405,
+      "yearLabel": "1405 CE",
+      "china": {
+        "titleZh": "郑和首次下西洋",
+        "titleEn": "Zheng He begins his first voyage to the Western Oceans",
+        "summaryZh": "明成祖永乐三年，郑和率船队首次远航，途经东南亚、印度洋沿岸等地。后续七次航行的规模、航线和贸易活动需要结合《明史》、碑刻、航海图和现代研究分别核验。",
+        "summaryEn": "In 1405, the third year of the Yongle reign, Zheng He led the first of his voyages, reaching Southeast Asia and the Indian Ocean coast. The scale, routes, and trade activities of the later voyages require separate verification through the History of Ming, inscriptions, nautical charts, and modern scholarship."
+      },
+      "world": {
+        "titleZh": "欧洲远洋探索的早期阶段",
+        "titleEn": "Early European maritime exploration",
+        "summaryZh": "15世纪初，葡萄牙等欧洲势力已在西非沿海开展航海活动；亨利王子相关的探索通常被视为这一进程的重要部分，但具体时间和成就仍有学术讨论。",
+        "summaryEn": "In the early fifteenth century, Portuguese and other European powers were already active along the West African coast. The explorations associated with Prince Henry are an important part of this process, although their precise dates and achievements remain subjects of scholarly discussion."
+      },
+      "comparison": {
+        "zh": "郑和船队与欧洲航海活动在技术、目的、赞助主体和历史影响上差异明显。不能仅凭船只数量或航行距离推断“谁先发现世界”，应比较贸易网络、国家能力、航海知识和后续制度选择。",
+        "en": "Zheng He's fleets and European maritime ventures differed in technology, aims, sponsorship, and historical consequences. Ship counts or distance alone cannot establish who 'discovered the world first'; comparison should examine trade networks, state capacity, navigational knowledge, and later institutional choices."
+      },
+      "sources": [
+        {
+          "title": "《明史·郑和传》",
+          "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7304",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "Zheng He — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zheng_He",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        },
+        {
+          "title": "Prince Henry the Navigator — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-ming-1644",
+      "period": "ming",
+      "year": 1644,
+      "yearLabel": "1644 CE",
+      "china": {
+        "titleZh": "明朝灭亡与清军入关",
+        "titleEn": "The fall of the Ming and the Qing entry through Shanhai Pass",
+        "summaryZh": "1644年，李自成军进入北京，崇祯帝自缢；随后吴三桂与清军在山海关附近交战，清军入关并逐步建立对全国的统治。",
+        "summaryEn": "In 1644, Li Zicheng's forces entered Beijing and the Chongzhen Emperor died by suicide. Wu Sangui then engaged Qing forces near Shanhai Pass; the Qing entered the pass and gradually established rule over China."
+      },
+      "world": {
+        "titleZh": "英国内战时期",
+        "titleEn": "The English Civil War",
+        "summaryZh": "1642年至1651年的英国内战围绕王权、议会、宗教和财政等冲突展开，1649年查理一世被处决，英格兰共和国随后建立。",
+        "summaryEn": "The English Civil War of 1642–1651 involved conflicts over monarchy, Parliament, religion, and finance. Charles I was executed in 1649, after which the Commonwealth of England was established."
+      },
+      "comparison": {
+        "zh": "1644年前后，中国与英国都经历了剧烈的政治危机，但两者的制度背景、战争规模、社会结构和后续发展路径不同。平行时间轴用于提示全球同期性，不直接证明相同的历史机制。",
+        "en": "Around 1644, both China and England experienced severe political crises, but their institutional contexts, war scales, social structures, and subsequent paths differed. A parallel timeline highlights global simultaneity rather than proving identical historical mechanisms."
+      },
+      "sources": [
+        {
+          "title": "《明史·庄烈帝本纪》",
+          "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7024",
+          "license": "public_domain_text",
+          "accessDate": "2026-12-13",
+          "use": "primary_source_reference"
+        },
+        {
+          "title": "English Civil War — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/English_Civil_War",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "ancient_text_public_domain; modern summary original draft",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    },
+    {
+      "id": "wh-qing-1793",
+      "period": "qing",
+      "year": 1793,
+      "yearLabel": "1793 CE",
+      "china": {
+        "titleZh": "马戛尔尼使团访华",
+        "titleEn": "The Macartney Embassy reaches China",
+        "summaryZh": "英国马戛尔尼使团于1793年抵达中国，试图就通商、使节驻京和贸易安排等事项与清朝交涉。双方在礼仪、外交关系和贸易诉求上的分歧，常被后世作为中西制度差异的案例讨论。",
+        "summaryEn": "The British Macartney Embassy reached China in 1793 to negotiate trade, diplomatic representation, and commercial arrangements. Differences over ritual, diplomatic relations, and trade demands have often been discussed as a case of institutional divergence between China and Britain."
+      },
+      "world": {
+        "titleZh": "法国大革命进入激进阶段",
+        "titleEn": "The French Revolution enters its radical phase",
+        "summaryZh": "1789年法国大革命爆发；到1793年，路易十六被处决，雅各宾派主导的恐怖统治开始，欧洲旧秩序受到剧烈冲击。",
+        "summaryEn": "The French Revolution began in 1789. By 1793, Louis XVI had been executed and the Jacobin-led Reign of Terror began, sharply destabilizing the European old order."
+      },
+      "comparison": {
+        "zh": "马戛尔尼使团与法国大革命同期，但前者是外交接触与贸易谈判，后者是国内政治革命。应避免把一次外交礼仪冲突直接解释为中国“封闭”或近代化失败的唯一原因。",
+        "en": "The Macartney Embassy and the French Revolution were contemporaneous, but one was a diplomatic and commercial negotiation while the other was a domestic political revolution. A single ritual dispute should not be treated as the sole explanation for China's later modernization trajectory."
+      },
+      "sources": [
+        {
+          "title": "Macartney Embassy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Macartney_Embassy",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        },
+        {
+          "title": "French Revolution — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/French_Revolution",
+          "license": "CC BY-SA 4.0; reference only, no text copied",
+          "accessDate": "2026-12-13",
+          "use": "modern_factual_reference"
+        }
+      ],
+      "copyrightStatus": "modern summary original draft; third-party references only",
+      "translationStatus": "machine_translated_pending_native_review",
+      "historianReviewStatus": "pending",
+      "contentStatus": "draft"
+    }
+  ]
+}
